@@ -1,0 +1,25 @@
+Kişisel kullanım koşulları
+
+Bu uygulamayı kişisel ve ticari olmayan amaçlarla çalıştırabilirsiniz.
+Bu izin yalnızca proje sahibinin hak sahibi olduğu özgün katkıları kapsar.
+Kaynak kodunu veya derlenmiş uygulamayı yeniden dağıtma, değiştirilmiş
+sürümlerini yayımlama ya da ticari amaçla kullanma izni vermez.
+
+Üçüncü taraf kodları ve kütüphaneleri kendi lisanslarına tabidir.
+Bu metin, söz konusu lisansların veya geçerli mevzuatın tanıdığı
+hakları sınırlamaz.
+
+Uygulama olduğu gibi sunulur. Belirli bir cihazla uyumluluk veya
+teknik destek taahhüdü verilmez.
+
+Üçüncü taraf bileşenleri
+
+- pypixelcolor — Lucas Balmès (lucagoc), MIT
+  https://github.com/lucagoc/pypixelcolor
+- bleak — Henrik Blidh ve katkıda bulunanlar, MIT
+  https://github.com/hbldh/bleak
+- PySide6 Essentials — Qt for Python, LGPLv3 seçeneği
+  https://www.qt.io/qt-for-python
+- Pillow — https://github.com/python-pillow/Pillow
+- NumPy — https://github.com/numpy/numpy
+- PyInstaller (derleme aracı) — https://github.com/pyinstaller/pyinstaller

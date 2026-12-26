@@ -1,0 +1,6 @@
+pypixelcolor>=0.5.0
+bleak>=0.22.0
+PySide6-Essentials>=6.7.0
+pillow>=10.0.0
+numpy>=1.26.0
+pyinstaller>=6.10.0

@@ -1,0 +1,22 @@
+# Python virtual environment & bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build artifacts & binaries (publish EXE via GitHub Releases instead)
+build/
+dist/
+*.manifest
+
+# Local runtime data, logs, and temporary files
+data/
+*.log
+.pytest_cache/
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
